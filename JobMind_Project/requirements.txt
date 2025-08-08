@@ -1,0 +1,15 @@
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+SQLAlchemy
+requests
+openai
+python-dotenv
+reportlab
+fpdf2
+weasyprint
+
+
+
+gunicorn
+

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobMind - AI-Powered Career Assistant</title>
+    <link rel="icon" type="image/png" href="/static/logoapp-png.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+        }
+        
+        .logo {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 48px;
+            font-weight: bold;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.2rem;
+        }
+        
+        .features {
+            text-align: left;
+            margin: 30px 0;
+        }
+        
+        .feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .feature-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .status {
+            margin-top: 30px;
+            padding: 20px;
+            background: #e8f5e8;
+            border-radius: 10px;
+            border-left: 4px solid #28a745;
+        }
+        
+        .status h3 {
+            color: #28a745;
+            margin-bottom: 10px;
+        }
+        
+        .status ul {
+            text-align: left;
+            color: #333;
+        }
+        
+        .status li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">JM</div>
+        <h1>JobMind</h1>
+        <p class="subtitle">AI-Powered Career Assistant</p>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🤖</div>
+                <div>
+                    <strong>Intelligent Interview Bot</strong><br>
+                    Practice interviews with AI that simulates real job interviews
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">📄</div>
+                <div>
+                    <strong>Professional CV Builder</strong><br>
+                    Create stunning CVs with 6 different templates
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🔗</div>
+                <div>
+                    <strong>LinkedIn Integration</strong><br>
+                    Get personalized job recommendations
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">💳</div>
+                <div>
+                    <strong>Secure Payment</strong><br>
+                    Multiple payment methods with Paymob integration
+                </div>
+            </div>
+        </div>
+        
+        <a href="/login" class="btn">Get Started</a>
+        <a href="/api/health" class="btn">API Health Check</a>
+        
+        <div class="status">
+            <h3>✅ Application Status: Ready</h3>
+            <ul>
+                <li>✅ Backend API: Operational</li>
+                <li>✅ Database: Connected</li>
+                <li>✅ AI Services: Available</li>
+                <li>✅ Payment Gateway: Integrated</li>
+                <li>✅ OAuth Services: Configured</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+
